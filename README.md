@@ -16,6 +16,7 @@ This is not a prompt collection that promises 10x anything. It's a small set of 
 | [04 - Saying you used AI](docs/04-disclosing-ai-use.md) | before you open a PR or publish a project |
 | [05 - Writing an AGENTS.md](docs/05-agents-md-guide.md) | when you set up a repo for assistants |
 | [06 - Failure log](docs/06-failure-log.md) | when you want to see what went wrong for real |
+| [07 - Reviewing AI-written tests](docs/07-reviewing-ai-written-tests.md) | when a test passes and you want to know which bugs it catches |
 
 Templates you can copy:
 
